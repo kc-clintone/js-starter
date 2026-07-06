@@ -1,0 +1,960 @@
+# JavaScript From Zero to Projects
+
+### A Beginner-Friendly JavaScript Course Built Around One Real Project
+
+---
+
+# Introduction
+
+Welcome!
+
+This course is designed for complete beginners. You don't need any previous programming experience—just curiosity and a willingness to learn.
+
+Instead of learning random JavaScript concepts one by one, you'll build **one real application** from start to finish. Every lesson introduces a new concept and immediately applies it to the project.
+
+By the end of this course, you'll have built a fully functional **Task Manager** called **TaskFlow**, while learning the JavaScript skills used in real-world web development.
+
+---
+
+# What You'll Learn
+
+By completing this course, you'll understand:
+
+* Variables
+* Data Types
+* Operators
+* Functions
+* Conditionals
+* Loops
+* Arrays
+* Objects
+* The DOM
+* Events
+* Modules
+* Local Storage
+* Fetch API
+* Async JavaScript
+* Basic Debugging
+* Project Organization
+
+You'll also learn how developers think when solving problems instead of just memorizing syntax.
+
+---
+
+# Project Overview
+
+Throughout this course you'll build:
+
+# TaskFlow
+
+Features include:
+
+* Add tasks
+* Delete tasks
+* Mark tasks complete
+* Save tasks between browser sessions
+* Search tasks
+* Filter completed tasks
+* Import tasks from an API
+* Organize code into modules
+
+Every lesson improves the same project.
+
+---
+
+# Prerequisites
+
+You'll need:
+
+* A computer
+* A modern web browser (Chrome, Edge, Firefox, or Brave)
+* Visual Studio Code
+* A willingness to experiment and make mistakes
+
+---
+
+# Course Structure
+
+Each lesson follows the same format:
+
+1. Goal
+2. New Concepts
+3. Examples
+4. Guided Project Step
+5. Challenge
+6. Recap
+
+This repetition makes learning easier and helps build confidence.
+
+---
+
+# Lesson 0 – Setting Up Your Environment
+
+## Goal
+
+Prepare your computer for JavaScript development.
+
+---
+
+## Topics
+
+* Installing Visual Studio Code
+* Creating project folders
+* Understanding HTML, CSS, and JavaScript
+* Opening Developer Tools
+* Using the Console
+
+---
+
+## Folder Structure
+
+```
+taskflow/
+
+    index.html
+
+    style.css
+
+    script.js
+```
+
+---
+
+## Your First JavaScript
+
+```javascript
+console.log("Hello, JavaScript!");
+```
+
+Open your browser console.
+
+You should see:
+
+```
+Hello, JavaScript!
+```
+
+Congratulations!
+
+You just ran your first JavaScript program.
+
+---
+
+## Project Step
+
+Create the TaskFlow project folder and open it in VS Code.
+
+---
+
+## Challenge
+
+Print your name in the console.
+
+---
+
+## Recap
+
+Today you learned:
+
+* How JavaScript runs
+* How to use VS Code
+* How to use the browser console
+
+---
+
+# Lesson 1 – Variables
+
+## Goal
+
+Learn how JavaScript stores information.
+
+---
+
+## What is a Variable?
+
+A variable is a container that stores information.
+
+Example:
+
+```javascript
+let name = "Alice";
+```
+
+Think of it like a labeled box.
+
+```
+Name
+--------
+Alice
+```
+
+---
+
+## let vs const
+
+Use **let** when the value changes.
+
+```javascript
+let score = 0;
+```
+
+Use **const** when it never changes.
+
+```javascript
+const appName = "TaskFlow";
+```
+
+---
+
+## Data Types
+
+### Strings
+
+```javascript
+let city = "Nairobi";
+```
+
+### Numbers
+
+```javascript
+let age = 25;
+```
+
+### Booleans
+
+```javascript
+let completed = false;
+```
+
+---
+
+## Project Step
+
+Create these variables:
+
+```javascript
+const appName = "TaskFlow";
+
+let totalTasks = 0;
+
+let appRunning = true;
+```
+
+Print them to the console.
+
+---
+
+## Challenge
+
+Create variables for:
+
+* Your name
+* Your favorite food
+* Your age
+
+Print all three.
+
+---
+
+## Recap
+
+Today you learned:
+
+* Variables
+* Strings
+* Numbers
+* Booleans
+* let
+* const
+
+---
+
+# Lesson 2 – Functions
+
+## Goal
+
+Learn how to reuse code.
+
+---
+
+Instead of writing the same code repeatedly, place it inside a function.
+
+Example:
+
+```javascript
+function greet() {
+    console.log("Hello!");
+}
+```
+
+Call it:
+
+```javascript
+greet();
+```
+
+Output:
+
+```
+Hello!
+```
+
+---
+
+## Parameters
+
+Functions can receive information.
+
+```javascript
+function greet(name) {
+    console.log("Hello " + name);
+}
+
+greet("John");
+```
+
+Output
+
+```
+Hello John
+```
+
+---
+
+## Returning Values
+
+```javascript
+function add(a, b) {
+    return a + b;
+}
+
+let answer = add(5, 7);
+```
+
+---
+
+## Arrow Functions
+
+```javascript
+const add = (a, b) => a + b;
+```
+
+---
+
+## Project Step
+
+Create
+
+```javascript
+function displayWelcome() {
+    console.log("Welcome to TaskFlow!");
+}
+```
+
+Call it.
+
+---
+
+## Challenge
+
+Create a function that greets any person.
+
+Example:
+
+```
+Hello Sarah!
+Hello David!
+Hello Alex!
+```
+
+---
+
+## Recap
+
+Today you learned:
+
+* Functions
+* Parameters
+* Return values
+* Arrow functions
+
+---
+
+# Lesson 3 – Conditionals
+
+## Goal
+
+Teach the computer how to make decisions.
+
+---
+
+Example
+
+```javascript
+let age = 20;
+
+if (age >= 18) {
+    console.log("Adult");
+}
+```
+
+---
+
+## if...else
+
+```javascript
+if (completed) {
+    console.log("Task Finished");
+} else {
+    console.log("Task Pending");
+}
+```
+
+---
+
+## Comparison Operators
+
+```
+>
+
+<
+
+>=
+
+<=
+
+===
+
+!==
+
+```
+
+---
+
+## Logical Operators
+
+```
+&&
+
+||
+
+!
+```
+
+---
+
+## Project Step
+
+If there are no tasks:
+
+```
+No Tasks Yet
+```
+
+Otherwise:
+
+```
+Display all tasks
+```
+
+---
+
+## Challenge
+
+Ask yourself:
+
+If score is greater than 80
+
+Print
+
+```
+Excellent!
+```
+
+Otherwise
+
+```
+Keep Practicing!
+```
+
+---
+
+# Lesson 4 – Loops
+
+## Goal
+
+Repeat code efficiently.
+
+---
+
+Example
+
+```javascript
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}
+```
+
+---
+
+Looping through arrays
+
+```javascript
+const fruits = ["Apple", "Orange", "Banana"];
+
+for (const fruit of fruits) {
+    console.log(fruit);
+}
+```
+
+---
+
+## Project Step
+
+Display every task using a loop.
+
+---
+
+## Challenge
+
+Print numbers from 1 to 20.
+
+---
+
+# Lesson 5 – Arrays
+
+## Goal
+
+Store multiple values.
+
+---
+
+Example
+
+```javascript
+const tasks = [
+    "Study",
+    "Exercise",
+    "Sleep"
+];
+```
+
+---
+
+Useful methods
+
+```javascript
+push()
+
+pop()
+
+shift()
+
+unshift()
+
+includes()
+
+find()
+
+filter()
+
+map()
+```
+
+---
+
+Example
+
+```javascript
+tasks.push("Cook");
+```
+
+---
+
+Project
+
+Allow users to add new tasks.
+
+---
+
+Challenge
+
+Create an array containing five favorite movies.
+
+Print each movie.
+
+---
+
+# Lesson 6 – Objects
+
+## Goal
+
+Store related information together.
+
+---
+
+Example
+
+```javascript
+const task = {
+    title: "Study",
+    completed: false
+};
+```
+
+---
+
+Access properties
+
+```javascript
+console.log(task.title);
+```
+
+---
+
+Update properties
+
+```javascript
+task.completed = true;
+```
+
+---
+
+Project
+
+Replace this
+
+```javascript
+["Study","Exercise"]
+```
+
+with
+
+```javascript
+[
+    {
+        title: "Study",
+        completed: false
+    }
+]
+```
+
+---
+
+Challenge
+
+Create an object describing yourself.
+
+---
+
+# Lesson 7 – The DOM
+
+## Goal
+
+Make JavaScript change web pages.
+
+---
+
+Learn
+
+```javascript
+document.querySelector()
+
+createElement()
+
+appendChild()
+
+textContent
+
+innerHTML
+```
+
+---
+
+Example
+
+```javascript
+const heading = document.querySelector("h1");
+
+heading.textContent = "TaskFlow";
+```
+
+---
+
+Project
+
+Display all tasks on the webpage.
+
+---
+
+Challenge
+
+Change the page title using JavaScript.
+
+---
+
+# Lesson 8 – Events
+
+## Goal
+
+Respond to user actions.
+
+---
+
+Learn
+
+```javascript
+click
+
+submit
+
+keydown
+```
+
+---
+
+Example
+
+```javascript
+button.addEventListener("click", addTask);
+```
+
+---
+
+Project
+
+Users can now:
+
+* Add tasks
+* Delete tasks
+* Complete tasks
+
+---
+
+Challenge
+
+Create a button that changes a paragraph.
+
+---
+
+# Lesson 9 – Modules
+
+## Goal
+
+Split large programs into smaller files.
+
+---
+
+Example
+
+```
+app.js
+
+storage.js
+
+ui.js
+
+tasks.js
+```
+
+---
+
+Learn
+
+```javascript
+export
+
+import
+```
+
+---
+
+Project
+
+Organize TaskFlow.
+
+---
+
+# Lesson 10 – Local Storage
+
+## Goal
+
+Save data permanently.
+
+---
+
+Learn
+
+```javascript
+localStorage.setItem()
+
+localStorage.getItem()
+
+JSON.stringify()
+
+JSON.parse()
+```
+
+---
+
+Project
+
+Tasks remain after refreshing the browser.
+
+---
+
+Challenge
+
+Save your favorite color.
+
+Load it again after refresh.
+
+---
+
+# Lesson 11 – Async JavaScript
+
+## Goal
+
+Understand code that takes time.
+
+---
+
+Learn
+
+```
+Promises
+
+async
+
+await
+```
+
+---
+
+Example
+
+```javascript
+async function getData() {
+
+}
+```
+
+---
+
+Project
+
+Prepare TaskFlow for APIs.
+
+---
+
+# Lesson 12 – APIs
+
+## Goal
+
+Get information from the internet.
+
+---
+
+Learn
+
+```javascript
+fetch()
+```
+
+---
+
+Example
+
+```javascript
+fetch("https://jsonplaceholder.typicode.com/todos")
+```
+
+---
+
+Project
+
+Download tasks from the API.
+
+Display them.
+
+---
+
+Challenge
+
+Print only completed tasks.
+
+---
+
+# Lesson 13 – Final Improvements
+
+## Goal
+
+Polish your application.
+
+---
+
+Add:
+
+* Search
+* Filters
+* Dark Mode
+* Due Dates
+* Task Counter
+* Better Styling
+
+---
+
+Congratulations!
+
+You have now built a real JavaScript application.
+
+---
+
+# Final Project Checklist
+
+By the end of this course your application should:
+
+☐ Add Tasks
+
+☐ Delete Tasks
+
+☐ Edit Tasks
+
+☐ Mark Complete
+
+☐ Search Tasks
+
+☐ Filter Tasks
+
+☐ Save Tasks
+
+☐ Load Tasks
+
+☐ Import API Tasks
+
+☐ Use Modules
+
+☐ Be Well Organized
+
+☐ Have Clean Code
+
+---
+
+# Next Steps
+
+Congratulations on finishing your first JavaScript course!
+
+Here are some great projects to build next:
+
+1. Calculator
+2. Weather App
+3. Expense Tracker
+4. Quiz App
+5. Notes App
+6. Movie Search App
+7. Habit Tracker
+8. Pomodoro Timer
+9. Kanban Board
+10. Personal Portfolio
+
+Remember: the best way to learn programming is by building. Every project teaches you something new, and every mistake is an opportunity to improve. Keep experimenting, stay curious, and most importantly—have fun coding! 🚀
