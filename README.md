@@ -73,10 +73,23 @@ taskflow-js-course/
 │   ├── 12-apis.md
 │   └── 13-final-improvements.md
 │
-└── project/                   ← starter files for TaskFlow
-    ├── index.html
-    ├── style.css
-    └── script.js
+├── project/                    ← starter files for TaskFlow
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── projects/                   ← 10 more guided projects to build after TaskFlow
+    ├── README.md
+    ├── 01-calculator/
+    ├── 02-weather-app/
+    ├── 03-expense-tracker/
+    ├── 04-quiz-app/
+    ├── 05-notes-app/
+    ├── 06-movie-search-app/
+    ├── 07-habit-tracker/
+    ├── 08-pomodoro-timer/
+    ├── 09-kanban-board/
+    └── 10-personal-portfolio/
 ```
 
 ## 🗺️ Course Structure
@@ -109,6 +122,10 @@ Every lesson follows the same format, so you always know what to expect:
 | 12 | [APIs](lessons/12-apis.md) | Getting data from the internet |
 | 13 | [Final Improvements](lessons/13-final-improvements.md) | Polishing TaskFlow |
 
+## 🧩 More Projects
+
+Finished TaskFlow? Head to the [`projects/`](projects/README.md) folder for 10 more fully guided projects (Calculator, Weather App, Expense Tracker, Quiz App, Notes App, Movie Search App, Habit Tracker, Pomodoro Timer, Kanban Board, and Personal Portfolio), each with its own step-by-step lesson and starter files.
+
 ## 🚀 Getting Started
 
 1. Clone this repository:
@@ -126,7 +143,7 @@ See [CHECKLIST.md](CHECKLIST.md) for the full list of features your finished app
 
 ## 🧭 Next Steps
 
-Once you finish, try building one of these on your own:
+Once you finish TaskFlow, work through the [`projects/`](projects/README.md) folder — 10 more guided projects, same lesson format:
 
 1. Calculator
 2. Weather App

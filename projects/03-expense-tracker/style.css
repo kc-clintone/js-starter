@@ -1,0 +1,67 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 2rem 1rem;
+}
+
+main {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+h1 { text-align: center; }
+
+#transaction-form {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+#transaction-form input,
+#transaction-form select {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#transaction-form button {
+    padding: 0.5rem 1rem;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#balance {
+    text-align: center;
+}
+
+#transaction-list {
+    list-style: none;
+    padding: 0;
+}
+
+#transaction-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    border-left: 4px solid #ccc;
+}
+
+#transaction-list li.income { border-left-color: #22c55e; }
+#transaction-list li.expense { border-left-color: #ef4444; }
+
+#transaction-list button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #999;
+}

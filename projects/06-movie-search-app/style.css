@@ -1,0 +1,53 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    margin: 0;
+    padding: 2rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 { text-align: center; }
+
+#search-input {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+#results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.movie-card {
+    background: #1c1c1c;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    padding-bottom: 0.5rem;
+}
+
+.movie-card img {
+    width: 100%;
+    display: block;
+}
+
+.movie-card h3 {
+    font-size: 0.9rem;
+    margin: 0.5rem 0.5rem 0.2rem;
+}
+
+.movie-card p {
+    font-size: 0.8rem;
+    color: #aaa;
+    margin: 0 0.5rem;
+}

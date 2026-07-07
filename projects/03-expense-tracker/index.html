@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>💰 Expense Tracker</h1>
+
+        <form id="transaction-form">
+            <input id="description" placeholder="Description" required>
+            <input id="amount" type="number" step="0.01" placeholder="Amount" required>
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button type="submit">Add</button>
+        </form>
+
+        <h2 id="balance">Balance: $0.00</h2>
+        <p>Income: <span id="total-income">$0.00</span> | Expenses: <span id="total-expenses">$0.00</span></p>
+
+        <ul id="transaction-list"></ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

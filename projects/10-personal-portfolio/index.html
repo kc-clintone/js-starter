@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Your Name</div>
+            <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h1>Hi, I'm Your Name 👋</h1>
+        <p>I build things with JavaScript.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Write a short paragraph about who you are and what you're learning/building.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>TaskFlow</h3>
+                <p>A task manager built while learning JavaScript fundamentals.</p>
+            </div>
+            <!-- Add more project cards here -->
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input id="email" type="email" placeholder="Your email" required>
+            <textarea id="message" placeholder="Your message" required></textarea>
+            <button type="submit">Send</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Name. Built with HTML, CSS &amp; JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

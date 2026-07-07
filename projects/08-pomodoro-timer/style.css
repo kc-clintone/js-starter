@@ -1,0 +1,43 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #fef3c7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+main {
+    text-align: center;
+    background: white;
+    padding: 3rem 4rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+#time-display {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+button {
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background: #f59e0b;
+    color: white;
+    cursor: pointer;
+}
+
+#reset-btn {
+    background: #9ca3af;
+}
