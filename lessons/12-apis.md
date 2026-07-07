@@ -2,11 +2,11 @@
 
 # Lesson 12 – APIs
 
-## 🎯 Goal
+##  Goal
 
 Get information from the internet and bring it into your app.
 
-## 📖 New Concepts
+##  New Concepts
 
 An **API** (Application Programming Interface) lets your app request data from another service. In the browser, you request that data using `fetch()`.
 
@@ -28,7 +28,7 @@ async function getTodos() {
 getTodos();
 ```
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 async function getFirstFiveTodos() {
@@ -40,7 +40,7 @@ async function getFirstFiveTodos() {
 getFirstFiveTodos();
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Fill in the `importTasksFromAPI` function from Lesson 11, and hook it up to a button:
 
@@ -80,11 +80,11 @@ Add the button to `index.html`:
 const importButton = document.querySelector("#import-btn");
 ```
 
-## 💪 Challenge
+##  Challenge
 
 After importing, print only the **completed** tasks to the console (hint: use `.filter()` from Lesson 5).
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

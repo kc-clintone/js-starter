@@ -2,18 +2,18 @@
 
 # Project 2: Weather App
 
-## 🎯 Goal
+##  Goal
 
 Build an app that shows the current weather for any city, using a real public API — no API key required.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Calling a **public API** ([Open-Meteo](https://open-meteo.com/)) with `fetch`
 - Chaining two API calls: one to convert a city name into coordinates (**geocoding**), one to get the weather for those coordinates
 - Using the browser's **Geolocation API** to detect the user's current location
 - Handling **errors** gracefully (city not found, network failure, permission denied)
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Search weather by city name
 - [ ] "Use My Location" button using Geolocation
@@ -21,7 +21,7 @@ Build an app that shows the current weather for any city, using a real public AP
 - [ ] Shows a loading state while fetching
 - [ ] Shows a friendly error message if the city isn't found
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — HTML structure
 
@@ -79,11 +79,11 @@ async function showWeatherFor(city) {
 
         resultDiv.innerHTML = `
             <h2>${location.name}, ${location.country}</h2>
-            <p>🌡️ ${weather.temperature}°C</p>
-            <p>💨 Wind: ${weather.windspeed} km/h</p>
+            <p>️ ${weather.temperature}°C</p>
+            <p> Wind: ${weather.windspeed} km/h</p>
         `;
     } catch (error) {
-        resultDiv.textContent = `⚠️ ${error.message}`;
+        resultDiv.textContent = `️ ${error.message}`;
     }
 }
 
@@ -112,25 +112,25 @@ document.querySelector("#location-btn").addEventListener("click", async () => {
         const weather = await getWeather(latitude, longitude);
         resultDiv.innerHTML = `
             <h2>Your Location</h2>
-            <p>🌡️ ${weather.temperature}°C</p>
-            <p>💨 Wind: ${weather.windspeed} km/h</p>
+            <p>️ ${weather.temperature}°C</p>
+            <p> Wind: ${weather.windspeed} km/h</p>
         `;
     } catch (error) {
-        resultDiv.textContent = "⚠️ Couldn't get your location.";
+        resultDiv.textContent = "️ Couldn't get your location.";
     }
 });
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a 3-day forecast using Open-Meteo's `daily=temperature_2m_max,temperature_2m_min` parameters.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Show a different weather icon/emoji based on conditions
 - Remember the last searched city with `localStorage`
 - Add unit toggle (°C / °F)
 
-## 📝 Recap
+##  Recap
 
 You practiced chaining multiple async API calls, wrapping a callback-based browser API (Geolocation) in a Promise, and handling real-world errors like "city not found."

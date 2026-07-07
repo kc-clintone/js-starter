@@ -2,11 +2,11 @@
 
 # Lesson 4 – Loops
 
-## 🎯 Goal
+##  Goal
 
 Repeat code efficiently instead of copy-pasting it.
 
-## 📖 New Concepts
+##  New Concepts
 
 ### The `for` Loop
 
@@ -34,7 +34,7 @@ for (const fruit of fruits) {
 
 This prints each fruit, one per line — no need to track an index manually.
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const numbers = [10, 20, 30];
@@ -47,7 +47,7 @@ for (const number of numbers) {
 // 60
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Display every task in your `tasks` array using a loop:
 
@@ -59,11 +59,11 @@ for (const task of tasks) {
 }
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Print numbers from 1 to 20 using a `for` loop.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

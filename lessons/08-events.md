@@ -2,11 +2,11 @@
 
 # Lesson 8 – Events
 
-## 🎯 Goal
+##  Goal
 
 Respond to user actions like clicks and keystrokes.
 
-## 📖 New Concepts
+##  New Concepts
 
 Common events you'll use:
 
@@ -24,7 +24,7 @@ button.addEventListener("click", addTask);
 
 This tells the browser: "when `button` is clicked, run the `addTask` function."
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const button = document.querySelector("#my-button");
@@ -34,7 +34,7 @@ button.addEventListener("click", () => {
 });
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Update `index.html` with an input and button for adding tasks, plus buttons for each task to complete/delete it:
 
@@ -67,14 +67,14 @@ function renderTasks() {
         }
 
         const completeBtn = document.createElement("button");
-        completeBtn.textContent = "✓";
+        completeBtn.textContent = "";
         completeBtn.addEventListener("click", () => {
             tasks[index].completed = !tasks[index].completed;
             renderTasks();
         });
 
         const deleteBtn = document.createElement("button");
-        deleteBtn.textContent = "✕";
+        deleteBtn.textContent = "";
         deleteBtn.addEventListener("click", () => {
             tasks.splice(index, 1);
             renderTasks();
@@ -98,11 +98,11 @@ renderTasks();
 
 Now users can add, complete, and delete tasks directly in the browser!
 
-## 💪 Challenge
+##  Challenge
 
 Create a button that changes the text of a paragraph when clicked.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

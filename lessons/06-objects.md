@@ -2,11 +2,11 @@
 
 # Lesson 6 – Objects
 
-## 🎯 Goal
+##  Goal
 
 Store related pieces of information together.
 
-## 📖 New Concepts
+##  New Concepts
 
 An **object** groups related data using key-value pairs:
 
@@ -29,7 +29,7 @@ console.log(task.title); // "Study"
 task.completed = true;
 ```
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const task = {
@@ -42,7 +42,7 @@ task.completed = true;
 console.log(task.completed);   // true
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Right now your tasks are just plain strings:
 
@@ -67,11 +67,11 @@ const tasks = [
 
 This is a big step for TaskFlow — now every task can carry a `completed` status alongside its title, and later on we can add more properties (like due dates).
 
-## 💪 Challenge
+##  Challenge
 
 Create an object describing yourself, with at least three properties (e.g. `name`, `age`, `favoriteFood`). Print each property to the console.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

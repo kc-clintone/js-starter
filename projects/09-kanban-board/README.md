@@ -2,17 +2,17 @@
 
 # Project 9: Kanban Board
 
-## 🎯 Goal
+##  Goal
 
 Build a Trello-style board where cards can be dragged between columns.
 
-## 📖 New Concepts
+##  New Concepts
 
 - The browser's native **Drag and Drop API** (`dragstart`, `dragover`, `drop`)
 - Nested data structures (columns containing arrays of cards)
 - Re-rendering an entire board from a single source of truth
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Three columns: "To Do", "In Progress", "Done"
 - [ ] Add a new card to any column
@@ -20,7 +20,7 @@ Build a Trello-style board where cards can be dragged between columns.
 - [ ] Delete a card
 - [ ] Board persists via `localStorage`
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Data shape
 
@@ -126,16 +126,16 @@ document.querySelectorAll(".cards").forEach(columnEl => {
 renderBoard();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add the ability to reorder cards *within* the same column, not just move them between columns.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add card colors/labels
 - Add due dates to cards, with overdue cards highlighted in red
 - Support touch devices (native HTML5 drag-and-drop doesn't work on mobile by default — you'd need a library or custom touch handlers)
 
-## 📝 Recap
+##  Recap
 
 You practiced the native Drag and Drop API and managing a nested data structure (columns of cards) as a single source of truth that the whole board re-renders from.

@@ -2,11 +2,11 @@
 
 # Lesson 9 – Modules
 
-## 🎯 Goal
+##  Goal
 
 Split a large program into smaller, organized files.
 
-## 📖 New Concepts
+##  New Concepts
 
 As TaskFlow grows, keeping everything in one `script.js` file becomes messy. **Modules** let you split code across files and share it using `export` and `import`.
 
@@ -39,12 +39,12 @@ export function addTask(tasks, title) {
 import { addTask } from "./tasks.js";
 ```
 
-> ⚠️ To use modules in the browser, your `<script>` tag needs `type="module"`:
+> ️ To use modules in the browser, your `<script>` tag needs `type="module"`:
 > ```html
 > <script type="module" src="app.js"></script>
 > ```
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 // tasks.js
@@ -59,7 +59,7 @@ const task = createTask("Study");
 console.log(task);
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Reorganize TaskFlow into modules:
 
@@ -74,11 +74,11 @@ Update `index.html`:
 <script type="module" src="app.js"></script>
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Move your `renderTasks` function from Lesson 8 into `ui.js`, export it, and import it into `app.js`.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

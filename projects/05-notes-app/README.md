@@ -2,18 +2,18 @@
 
 # Project 5: Notes App
 
-## 🎯 Goal
+##  Goal
 
 Build a notes app with full CRUD (Create, Read, Update, Delete) and persistence.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Full **CRUD** pattern (you've done C/R/D in TaskFlow — this adds **U**pdate)
 - Generating unique IDs (`crypto.randomUUID()`) instead of relying on array index, which breaks when items are deleted
 - Editing text directly using `contenteditable`
 - Auto-saving as the user types (`input` event + light debouncing)
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Create a new note
 - [ ] View all notes in a grid or list
@@ -22,7 +22,7 @@ Build a notes app with full CRUD (Create, Read, Update, Delete) and persistence.
 - [ ] Auto-saves to `localStorage` as you type
 - [ ] Notes persist after refresh
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Why unique IDs matter
 
@@ -109,16 +109,16 @@ notesGrid.addEventListener("click", (event) => {
 renderNotes();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a "last edited X minutes ago" label to each note, updating live using `note.updatedAt`.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add note search (like TaskFlow's search)
 - Add color labels/tags for notes
 - Add a "pin to top" feature
 
-## 📝 Recap
+##  Recap
 
 You practiced full CRUD, why unique IDs beat array indexes once editing is involved, and how to update data without disrupting the DOM while a user is actively typing.

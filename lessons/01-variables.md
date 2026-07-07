@@ -2,11 +2,11 @@
 
 # Lesson 1 – Variables
 
-## 🎯 Goal
+##  Goal
 
 Learn how JavaScript stores information.
 
-## 📖 New Concepts
+##  New Concepts
 
 ### What is a Variable?
 
@@ -35,10 +35,10 @@ Use **`const`** when the value should never change:
 
 ```javascript
 const appName = "TaskFlow";
-// appName = "Something else"; // ❌ this would cause an error
+// appName = "Something else"; //  this would cause an error
 ```
 
-> 💡 **Tip:** Default to `const`. Only use `let` when you know the value needs to change.
+>  **Tip:** Default to `const`. Only use `let` when you know the value needs to change.
 
 ### Data Types
 
@@ -60,7 +60,7 @@ let age = 25;
 let completed = false;
 ```
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 let city = "Nairobi";
@@ -72,7 +72,7 @@ console.log(age);
 console.log(completed);
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 In `script.js`, create these variables and print each one to the console:
 
@@ -86,7 +86,7 @@ console.log(totalTasks);
 console.log(appRunning);
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Create three variables:
 
@@ -96,7 +96,7 @@ Create three variables:
 
 Print all three to the console.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

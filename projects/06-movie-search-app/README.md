@@ -2,18 +2,18 @@
 
 # Project 6: Movie Search App
 
-## 🎯 Goal
+##  Goal
 
 Build a movie search app using a real public API — no key required.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Using the free **iTunes Search API** to look up movies
 - **Debouncing** — waiting until the user stops typing before firing a search, instead of searching on every keystroke
 - Rendering a grid of dynamic results (posters, titles, dates)
 - Handling "no results" and loading states
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Search box that searches as you type (debounced)
 - [ ] Displays a grid of movie posters + titles
@@ -21,7 +21,7 @@ Build a movie search app using a real public API — no key required.
 - [ ] Shows a "no results" message when appropriate
 - [ ] Shows a loading indicator while fetching
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Understand the API
 
@@ -113,18 +113,18 @@ resultsGrid.addEventListener("click", (event) => {
 });
 ```
 
-> 💡 To make `lastResults` available here, store the most recent search results in a variable outside the function (e.g. `let lastResults = [];`) and update it inside `renderMovies`.
+>  To make `lastResults` available here, store the most recent search results in a variable outside the function (e.g. `let lastResults = [];`) and update it inside `renderMovies`.
 
-## 💪 Challenge
+##  Challenge
 
 Add genre and price info to each movie card (`primaryGenreName`, `trackPrice` fields from the API response).
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add a "favorites" list using `localStorage`
 - Add pagination ("Load More" button using the API's `limit`/`offset`)
 - Let users switch between searching Movies, Music, and TV Shows (`media` parameter)
 
-## 📝 Recap
+##  Recap
 
 You practiced calling a real public search API, debouncing input to avoid excessive requests, and rendering a dynamic grid of results.

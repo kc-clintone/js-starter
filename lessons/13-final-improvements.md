@@ -2,13 +2,13 @@
 
 # Lesson 13 – Final Improvements
 
-## 🎯 Goal
+##  Goal
 
 Polish TaskFlow into a finished, portfolio-ready application.
 
-## 📖 New Concepts & Features to Add
+##  New Concepts & Features to Add
 
-### 🔍 Search
+###  Search
 
 ```javascript
 searchInput.addEventListener("input", () => {
@@ -20,7 +20,7 @@ searchInput.addEventListener("input", () => {
 });
 ```
 
-### 🧹 Filters (e.g. show only completed tasks)
+###  Filters (e.g. show only completed tasks)
 
 ```javascript
 function getVisibleTasks(filter) {
@@ -34,7 +34,7 @@ function getVisibleTasks(filter) {
 }
 ```
 
-### 🌙 Dark Mode
+###  Dark Mode
 
 ```css
 body.dark-mode {
@@ -49,7 +49,7 @@ darkModeToggle.addEventListener("click", () => {
 });
 ```
 
-### 📅 Due Dates
+###  Due Dates
 
 Add a `dueDate` property to each task object:
 
@@ -57,7 +57,7 @@ Add a `dueDate` property to each task object:
 { title: "Study", completed: false, dueDate: "2026-07-10" }
 ```
 
-### 🔢 Task Counter
+###  Task Counter
 
 ```javascript
 function updateTaskCounter() {
@@ -66,27 +66,27 @@ function updateTaskCounter() {
 }
 ```
 
-### 🎨 Better Styling
+###  Better Styling
 
 Take some time to improve `style.css` — spacing, fonts, colors, hover states, and responsiveness for mobile screens.
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Pick as many of the features above as you can and add them to TaskFlow. There's no single "right" order — work through them one at a time, testing in the browser after each change.
 
-## 💪 Challenge
+##  Challenge
 
 Add one feature that wasn't listed here — something you wish TaskFlow had. Some ideas: task priorities, categories/tags, drag-and-drop reordering, or an "undo delete" button.
 
-## 🎉 Congratulations!
+##  Congratulations!
 
 You have now built a real JavaScript application — from your very first `console.log` to fetching live data from an API. That's a genuine, complete project you can show off.
 
-## ✅ Final Project Checklist
+##  Final Project Checklist
 
 See [CHECKLIST.md](../CHECKLIST.md) to confirm TaskFlow has everything it needs.
 
-## 🧭 Next Steps
+##  Next Steps
 
 Here are some great projects to build next, using everything you just learned:
 
@@ -101,6 +101,6 @@ Here are some great projects to build next, using everything you just learned:
 9. Kanban Board
 10. Personal Portfolio
 
-> Remember: the best way to learn programming is by building. Every project teaches you something new, and every mistake is an opportunity to improve. Keep experimenting, stay curious, and most importantly — have fun coding! 🚀
+> Remember: the best way to learn programming is by building. Every project teaches you something new, and every mistake is an opportunity to improve. Keep experimenting, stay curious, and most importantly — have fun coding! 
 
 [← Back to Course Home](../README.md)

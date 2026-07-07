@@ -2,11 +2,11 @@
 
 # Lesson 2 – Functions
 
-## 🎯 Goal
+##  Goal
 
 Learn how to reuse code.
 
-## 📖 New Concepts
+##  New Concepts
 
 Instead of writing the same code repeatedly, place it inside a **function**.
 
@@ -67,7 +67,7 @@ A shorter way to write functions:
 const add = (a, b) => a + b;
 ```
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 function multiply(a, b) {
@@ -80,7 +80,7 @@ const square = (n) => n * n;
 console.log(square(5)); // 25
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 In `script.js`, create and call this function:
 
@@ -92,7 +92,7 @@ function displayWelcome() {
 displayWelcome();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Create a function that greets any person by name. Calling it with different names should produce output like:
 
@@ -102,7 +102,7 @@ Hello David!
 Hello Alex!
 ```
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

@@ -2,11 +2,11 @@
 
 # Lesson 7 – The DOM
 
-## 🎯 Goal
+##  Goal
 
 Make JavaScript change what appears on a web page.
 
-## 📖 New Concepts
+##  New Concepts
 
 The **DOM** (Document Object Model) is the browser's representation of your HTML page as objects that JavaScript can read and change.
 
@@ -20,7 +20,7 @@ The **DOM** (Document Object Model) is the browser's representation of your HTML
 | `textContent` | reads or sets an element's text |
 | `innerHTML` | reads or sets an element's HTML content |
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const heading = document.querySelector("h1");
@@ -35,7 +35,7 @@ listItem.textContent = "Study";
 document.querySelector("ul").appendChild(listItem);
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Update `index.html` to include a place to show your tasks:
 
@@ -63,11 +63,11 @@ for (const task of tasks) {
 
 Refresh the page — you should see your tasks listed!
 
-## 💪 Challenge
+##  Challenge
 
 Change the page's `<title>` tag using JavaScript (hint: `document.title = "..."`).
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

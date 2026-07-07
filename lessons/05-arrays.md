@@ -2,11 +2,11 @@
 
 # Lesson 5 – Arrays
 
-## 🎯 Goal
+##  Goal
 
 Learn how to store multiple values in a single variable.
 
-## 📖 New Concepts
+##  New Concepts
 
 An **array** is an ordered list of values:
 
@@ -31,7 +31,7 @@ const tasks = [
 | `filter()` | returns all matching items |
 | `map()` | transforms every item into something new |
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const tasks = ["Study", "Exercise", "Sleep"];
@@ -45,7 +45,7 @@ const longTasks = tasks.filter(task => task.length > 5);
 console.log(longTasks); // ["Exercise"]
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Allow users to add new tasks to the array:
 
@@ -60,11 +60,11 @@ function addTask(taskName) {
 addTask("Cook");
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Create an array containing five of your favorite movies, and print each one using a loop.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

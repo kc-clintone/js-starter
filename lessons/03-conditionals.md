@@ -2,11 +2,11 @@
 
 # Lesson 3 – Conditionals
 
-## 🎯 Goal
+##  Goal
 
 Teach the computer how to make decisions.
 
-## 📖 New Concepts
+##  New Concepts
 
 ### `if` Statements
 
@@ -41,7 +41,7 @@ if (completed) {
 | `===` | equal to |
 | `!==` | not equal to |
 
-> 💡 Always use `===` and `!==` in JavaScript instead of `==` and `!=` — they compare both value *and* type, which avoids confusing bugs.
+>  Always use `===` and `!==` in JavaScript instead of `==` and `!=` — they compare both value *and* type, which avoids confusing bugs.
 
 ### Logical Operators
 
@@ -51,7 +51,7 @@ if (completed) {
 | `\|\|` | OR — at least one condition must be true |
 | `!` | NOT — flips true/false |
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 let score = 92;
@@ -63,7 +63,7 @@ if (score > 80 && score <= 100) {
 }
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Add logic so that:
 
@@ -80,14 +80,14 @@ if (tasks.length === 0) {
 }
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Write a check where:
 
 - If `score` is greater than 80, print `"Excellent!"`
 - Otherwise, print `"Keep Practicing!"`
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 
