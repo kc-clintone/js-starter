@@ -2,18 +2,18 @@
 
 # Project 1: Calculator
 
-## 🎯 Goal
+##  Goal
 
 Build a working calculator that supports addition, subtraction, multiplication, division, and keyboard input.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Building a "display + buttons" UI pattern
 - Avoiding `eval()` (it's unsafe) by tracking numbers/operators yourself
 - **Event delegation** — listening for clicks on a parent container instead of every single button
 - Listening for keyboard input with `keydown`
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Display shows the current input
 - [ ] Number buttons append digits
@@ -23,7 +23,7 @@ Build a working calculator that supports addition, subtraction, multiplication, 
 - [ ] Keyboard input works (numbers, `+ - * /`, `Enter`, `Escape`)
 - [ ] Handles divide-by-zero gracefully
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — HTML structure
 
@@ -161,16 +161,16 @@ document.addEventListener("keydown", (event) => {
 });
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a `%` (percentage) button and a `+/-` (toggle sign) button.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Support decimal points properly (don't allow two `.` in one number)
 - Add a calculation history panel
 - Style it to look like a real phone calculator app
 
-## 📝 Recap
+##  Recap
 
 You practiced managing UI state in a single object, event delegation, and keyboard event handling — all patterns used constantly in real front-end apps.

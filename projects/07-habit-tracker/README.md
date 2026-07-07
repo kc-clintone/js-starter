@@ -2,18 +2,18 @@
 
 # Project 7: Habit Tracker
 
-## 🎯 Goal
+##  Goal
 
 Build an app that tracks daily habits on a calendar grid and calculates streaks.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Working with the JavaScript **`Date`** object
 - Generating a calendar grid dynamically for the current month
 - Storing completion data keyed by date (e.g. `"2026-07-07"`)
 - Calculating a **streak** (consecutive days completed)
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Add a new habit (e.g. "Drink Water", "Read", "Exercise")
 - [ ] Calendar grid for the current month per habit
@@ -21,7 +21,7 @@ Build an app that tracks daily habits on a calendar grid and calculates streaks.
 - [ ] Shows current streak for each habit
 - [ ] Data persists via `localStorage`
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Data shape
 
@@ -74,7 +74,7 @@ function renderHabits() {
         }).join("");
 
         row.innerHTML = `
-            <h3>${habit.name} <span class="streak">🔥 ${calculateStreak(habit)} day streak</span></h3>
+            <h3>${habit.name} <span class="streak"> ${calculateStreak(habit)} day streak</span></h3>
             <div class="days">${daysHTML}</div>
         `;
         habitsContainer.appendChild(row);
@@ -131,16 +131,16 @@ document.querySelector("#add-habit-form").addEventListener("submit", (event) => 
 renderHabits();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a "longest streak ever" stat per habit, not just the current streak.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add a month navigator (previous/next month buttons)
 - Color-code streak length (e.g. gold for 7+ days)
 - Add a delete-habit button
 
-## 📝 Recap
+##  Recap
 
 You practiced working with JavaScript's `Date` object, generating dynamic calendar grids, and writing streak-calculation logic — a genuinely tricky but very common real-world pattern.

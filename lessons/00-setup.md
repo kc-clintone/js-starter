@@ -2,11 +2,11 @@
 
 # Lesson 0 – Setting Up Your Environment
 
-## 🎯 Goal
+##  Goal
 
 Prepare your computer for JavaScript development.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Installing Visual Studio Code
 - Creating project folders
@@ -22,7 +22,7 @@ Think of a web page like a house:
 - **CSS** is the decoration — paint, furniture, style.
 - **JavaScript** is the electricity — it makes things move, react, and function.
 
-## 🧪 Examples
+##  Examples
 
 ### Your First JavaScript
 
@@ -40,7 +40,7 @@ Hello, JavaScript!
 
 Congratulations — you just ran your first JavaScript program!
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Create the TaskFlow project folder with this structure, and open it in VS Code:
 
@@ -79,7 +79,7 @@ Add this basic starter to `index.html`:
 
 Open `index.html` in your browser, then open the Console. You shouldn't see any errors yet — just a blank console, ready for you to use.
 
-## 💪 Challenge
+##  Challenge
 
 In `script.js`, print your name in the console:
 
@@ -89,7 +89,7 @@ console.log("My name is ...");
 
 Refresh the page and check the console to confirm it printed.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

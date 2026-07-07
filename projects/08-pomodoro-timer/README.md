@@ -2,18 +2,18 @@
 
 # Project 8: Pomodoro Timer
 
-## 🎯 Goal
+##  Goal
 
 Build a focus timer that alternates between work sessions and breaks.
 
-## 📖 New Concepts
+##  New Concepts
 
 - `setInterval()` and `clearInterval()` for running code repeatedly
 - Managing a simple **state machine** ("work" mode vs. "break" mode)
 - Formatting seconds as `MM:SS`
 - Browser **Notifications API** (optional) to alert the user when time's up
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Start, pause, and reset the timer
 - [ ] Counts down from 25:00 (work) automatically
@@ -22,7 +22,7 @@ Build a focus timer that alternates between work sessions and breaks.
 - [ ] Shows which mode is active ("Focus" or "Break")
 - [ ] Plays a sound or shows a notification when a session ends
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — State
 
@@ -84,7 +84,7 @@ startBtn.addEventListener("click", () => {
 });
 ```
 
-> ⚠️ Always pair `setInterval` with `clearInterval`. Forgetting to clear it is one of the most common bugs in timer apps — it keeps running invisibly, sometimes creating multiple overlapping timers.
+> ️ Always pair `setInterval` with `clearInterval`. Forgetting to clear it is one of the most common bugs in timer apps — it keeps running invisibly, sometimes creating multiple overlapping timers.
 
 ### Step 4 — Switch between work and break
 
@@ -121,16 +121,16 @@ if ("Notification" in window && Notification.permission === "default") {
 }
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a settings panel that lets the user customize work/break lengths instead of the hardcoded 25/5.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Track completed Pomodoro sessions per day (persisted with `localStorage`)
 - Add a "long break" every 4th work session (the real Pomodoro Technique)
 - Add a subtle sound effect when a session ends
 
-## 📝 Recap
+##  Recap
 
 You practiced `setInterval`/`clearInterval`, building a small state machine with two modes, and (optionally) using the browser's Notification API.

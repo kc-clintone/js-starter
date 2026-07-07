@@ -2,11 +2,11 @@
 
 # Lesson 10 – Local Storage
 
-## 🎯 Goal
+##  Goal
 
 Save data so it survives a page refresh.
 
-## 📖 New Concepts
+##  New Concepts
 
 `localStorage` lets you save data in the browser, but it only stores **strings**. To store objects/arrays, convert them to and from text using `JSON`:
 
@@ -17,7 +17,7 @@ Save data so it survives a page refresh.
 | `JSON.stringify(obj)` | converts an object/array into a string |
 | `JSON.parse(str)` | converts a string back into an object/array |
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 const tasks = [{ title: "Study", completed: false }];
@@ -30,7 +30,7 @@ const savedTasks = JSON.parse(localStorage.getItem("tasks"));
 console.log(savedTasks);
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Create `storage.js`:
 
@@ -59,11 +59,11 @@ saveTasks(tasks);
 
 Now refresh the page — your tasks should still be there!
 
-## 💪 Challenge
+##  Challenge
 
 Save your favorite color to `localStorage`, refresh the page, and load it back into the console.
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 

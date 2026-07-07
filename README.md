@@ -1,4 +1,4 @@
-# JavaScript From Zero to Projects 🚀
+# JavaScript From Zero to Projects 
 
 **A beginner-friendly JavaScript course built around one real project: TaskFlow.**
 
@@ -6,13 +6,13 @@ No previous programming experience required — just curiosity and a willingness
 
 ---
 
-## 💡 How This Course Works
+##  How This Course Works
 
 Instead of teaching JavaScript concepts in isolation, this course has you build **one real application from start to finish**: a task manager called **TaskFlow**.
 
 Every lesson introduces a new concept and immediately applies it to the project, so you always see *why* a concept matters, not just *what* it is.
 
-## 🧠 What You'll Learn
+##  What You'll Learn
 
 - Variables & Data Types
 - Operators
@@ -30,27 +30,27 @@ Every lesson introduces a new concept and immediately applies it to the project,
 - Basic Debugging
 - Project Organization
 
-## 🛠️ The Project: TaskFlow
+## ️ The Project: TaskFlow
 
 By the end of the course, TaskFlow will be able to:
 
-- ✅ Add tasks
-- ✅ Delete tasks
-- ✅ Mark tasks complete
-- ✅ Save tasks between browser sessions
-- ✅ Search tasks
-- ✅ Filter completed tasks
-- ✅ Import tasks from an API
-- ✅ Organize code into modules
+-  Add tasks
+-  Delete tasks
+-  Mark tasks complete
+-  Save tasks between browser sessions
+-  Search tasks
+-  Filter completed tasks
+-  Import tasks from an API
+-  Organize code into modules
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - A computer
 - A modern web browser (Chrome, Edge, Firefox, or Brave)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - A willingness to experiment and make mistakes
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 taskflow-js-course/
@@ -92,7 +92,7 @@ taskflow-js-course/
     └── 10-personal-portfolio/
 ```
 
-## 🗺️ Course Structure
+## ️ Course Structure
 
 Every lesson follows the same format, so you always know what to expect:
 
@@ -103,7 +103,7 @@ Every lesson follows the same format, so you always know what to expect:
 5. **Challenge** — a small exercise to test your understanding
 6. **Recap** — a quick summary of what you learned
 
-## 📚 Lessons
+##  Lessons
 
 | # | Lesson | Topic |
 |---|--------|-------|
@@ -122,11 +122,11 @@ Every lesson follows the same format, so you always know what to expect:
 | 12 | [APIs](lessons/12-apis.md) | Getting data from the internet |
 | 13 | [Final Improvements](lessons/13-final-improvements.md) | Polishing TaskFlow |
 
-## 🧩 More Projects
+##  More Projects
 
 Finished TaskFlow? Head to the [`projects/`](projects/README.md) folder for 10 more fully guided projects (Calculator, Weather App, Expense Tracker, Quiz App, Notes App, Movie Search App, Habit Tracker, Pomodoro Timer, Kanban Board, and Personal Portfolio), each with its own step-by-step lesson and starter files.
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Clone this repository:
    ```bash
@@ -137,11 +137,11 @@ Finished TaskFlow? Head to the [`projects/`](projects/README.md) folder for 10 m
 3. Open `project/index.html` in your browser (right-click → "Open with Live Server" if you have the extension, or just double-click the file).
 4. Start with [Lesson 0](lessons/00-setup.md) and work through the lessons in order.
 
-## ✅ Final Project Checklist
+##  Final Project Checklist
 
 See [CHECKLIST.md](CHECKLIST.md) for the full list of features your finished app should have.
 
-## 🧭 Next Steps
+##  Next Steps
 
 Once you finish TaskFlow, work through the [`projects/`](projects/README.md) folder — 10 more guided projects, same lesson format:
 
@@ -156,8 +156,8 @@ Once you finish TaskFlow, work through the [`projects/`](projects/README.md) fol
 9. Kanban Board
 10. Personal Portfolio
 
-> Remember: the best way to learn programming is by building. Every project teaches you something new, and every mistake is an opportunity to improve. Keep experimenting, stay curious, and most importantly — have fun coding! 🚀
+> Remember: the best way to learn programming is by building. Every project teaches you something new, and every mistake is an opportunity to improve. Keep experimenting, stay curious, and most importantly — have fun coding! 
 
-## 📄 License
+##  License
 
 Feel free to use, fork, and adapt this course for your own learning or teaching. Attribution appreciated but not required.

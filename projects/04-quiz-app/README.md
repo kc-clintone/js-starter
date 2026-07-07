@@ -2,18 +2,18 @@
 
 # Project 4: Quiz App
 
-## 🎯 Goal
+##  Goal
 
 Build a multiple-choice quiz that tracks the user's score and shows a results screen at the end.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Storing structured data as an **array of question objects**
 - Tracking progress (current question index) and score as app state
 - Conditionally showing/hiding sections of the UI ("screens")
 - Basic timers per question (optional, using `setTimeout`)
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Shows one question at a time with multiple-choice answers
 - [ ] Highlights correct/incorrect answer after selection
@@ -22,7 +22,7 @@ Build a multiple-choice quiz that tracks the user's score and shows a results sc
 - [ ] Shows a final results screen with score out of total
 - [ ] "Restart Quiz" button
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Question data
 
@@ -131,16 +131,16 @@ function showResults() {
 renderQuestion();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a 15-second timer per question. If time runs out, automatically mark it as incorrect and move on (hint: `setTimeout` + `clearTimeout`).
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Load questions from a public trivia API like [Open Trivia DB](https://opentdb.com/) instead of a hardcoded array
 - Add difficulty levels
 - Show a review screen listing every question with the user's answer vs. the correct one
 
-## 📝 Recap
+##  Recap
 
 You practiced managing multi-screen app state (quiz vs. results), rendering dynamic UI from an array of objects, and building a scoring system.

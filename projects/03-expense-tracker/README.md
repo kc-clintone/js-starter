@@ -2,18 +2,18 @@
 
 # Project 3: Expense Tracker
 
-## 🎯 Goal
+##  Goal
 
 Build an app that tracks income and expenses, shows a running balance, and persists between sessions.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Using `.reduce()` to total up an array of numbers
 - Building a form and handling `submit` events (with `preventDefault()`)
 - Formatting numbers as currency
 - Categorizing transactions and summarizing by category
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Add a transaction (description, amount, type: income/expense)
 - [ ] Delete a transaction
@@ -22,7 +22,7 @@ Build an app that tracks income and expenses, shows a running balance, and persi
 - [ ] Data persists via `localStorage`
 - [ ] Optional: category breakdown
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — HTML form
 
@@ -66,7 +66,7 @@ function render() {
         item.innerHTML = `
             <span>${transaction.description}</span>
             <span>${transaction.type === "expense" ? "-" : "+"}${formatMoney(transaction.amount)}</span>
-            <button data-index="${index}">✕</button>
+            <button data-index="${index}"></button>
         `;
         list.appendChild(item);
     });
@@ -126,16 +126,16 @@ list.addEventListener("click", (event) => {
 render();
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Add a category dropdown (Food, Transport, Bills, Other) and show a summary of total spending per category.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add a simple bar chart showing spending by category (plain CSS bars, no library needed)
 - Add a date field and let users filter transactions by month
 - Add data export (download transactions as a `.csv` or `.json` file)
 
-## 📝 Recap
+##  Recap
 
 You practiced form handling, `.reduce()` for totals, and the same delete-by-index pattern you used in TaskFlow — showing how these patterns repeat across projects.

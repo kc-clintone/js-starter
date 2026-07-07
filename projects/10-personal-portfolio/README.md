@@ -2,11 +2,11 @@
 
 # Project 10: Personal Portfolio
 
-## 🎯 Goal
+##  Goal
 
 Build and **deploy** a personal portfolio site — the project you'll actually show to employers or clients.
 
-## 📖 New Concepts
+##  New Concepts
 
 - Writing **semantic HTML** (`<header>`, `<section>`, `<nav>`, `<footer>`) instead of just `<div>` everywhere
 - Responsive CSS with Flexbox/Grid and media queries (no JS needed for this part)
@@ -15,7 +15,7 @@ Build and **deploy** a personal portfolio site — the project you'll actually s
 
 This project is intentionally more design/HTML/CSS-heavy than the others — real portfolios are judged on first impressions as much as code.
 
-## ✅ Features Checklist
+##  Features Checklist
 
 - [ ] Hero section (your name, title, short intro)
 - [ ] About section
@@ -24,7 +24,7 @@ This project is intentionally more design/HTML/CSS-heavy than the others — rea
 - [ ] Mobile-responsive navigation
 - [ ] Deployed live on GitHub Pages
 
-## 🛠️ Step-by-Step Build Guide
+## ️ Step-by-Step Build Guide
 
 ### Step 1 — Semantic HTML skeleton
 
@@ -32,7 +32,7 @@ This project is intentionally more design/HTML/CSS-heavy than the others — rea
 <header>
     <nav>
         <div class="logo">Your Name</div>
-        <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <button id="nav-toggle" aria-label="Toggle navigation"></button>
         <ul id="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -42,7 +42,7 @@ This project is intentionally more design/HTML/CSS-heavy than the others — rea
 </header>
 
 <section id="hero">
-    <h1>Hi, I'm Your Name 👋</h1>
+    <h1>Hi, I'm Your Name </h1>
     <p>I build things with JavaScript.</p>
 </section>
 
@@ -127,16 +127,16 @@ form.addEventListener("submit", (event) => {
 
 Put that link at the top of your portfolio's own README and in your résumé!
 
-## 💪 Challenge
+##  Challenge
 
 Add a dark mode toggle (reuse the pattern from TaskFlow's Lesson 13) and remember the user's preference with `localStorage`.
 
-## 🚀 Stretch Goals
+##  Stretch Goals
 
 - Add subtle scroll-triggered animations (`IntersectionObserver`)
 - Add a downloadable PDF résumé link
 - Add real project screenshots and short case-study write-ups for each project in this course
 
-## 📝 Recap
+##  Recap
 
 You practiced semantic HTML, responsive design without JavaScript where possible, simple form validation, and — importantly — actually shipping a project live on the internet.

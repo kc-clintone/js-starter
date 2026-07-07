@@ -2,11 +2,11 @@
 
 # Lesson 11 – Async JavaScript
 
-## 🎯 Goal
+##  Goal
 
 Understand code that takes time to complete.
 
-## 📖 New Concepts
+##  New Concepts
 
 Some tasks (like fetching data from the internet) don't finish instantly. JavaScript handles this with:
 
@@ -18,7 +18,7 @@ Some tasks (like fetching data from the internet) don't finish instantly. JavaSc
 
 Without async handling, your app would freeze while waiting for slow operations (like a network request). `async`/`await` lets JavaScript keep working while it waits.
 
-## 🧪 Examples
+##  Examples
 
 ```javascript
 async function getData() {
@@ -46,7 +46,7 @@ async function delayedGreeting() {
 delayedGreeting();
 ```
 
-## 🛠️ Project Step
+## ️ Project Step
 
 Prepare TaskFlow for talking to an API by writing an empty `async` function you'll fill in next lesson:
 
@@ -57,11 +57,11 @@ export async function importTasksFromAPI() {
 }
 ```
 
-## 💪 Challenge
+##  Challenge
 
 Write an `async` function called `countdown` that logs `"3"`, waits one second, logs `"2"`, waits one second, logs `"1"`, waits one second, then logs `"Go!"`. (Hint: reuse the `wait()` helper above.)
 
-## 📝 Recap
+##  Recap
 
 Today you learned:
 
