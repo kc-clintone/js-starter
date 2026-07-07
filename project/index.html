@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>TaskFlow</h1>
+
+        <div class="task-input-row">
+            <input id="task-input" type="text" placeholder="What needs to be done?">
+            <button id="add-task-btn">Add Task</button>
+        </div>
+
+        <div class="controls-row">
+            <input id="search-input" type="text" placeholder="Search tasks...">
+            <button id="import-btn">Import Tasks from API</button>
+            <button id="dark-mode-btn">Toggle Dark Mode</button>
+        </div>
+
+        <p id="task-counter"></p>
+
+        <ul id="task-list"></ul>
+    </main>
+
+    <!--
+        This is a starter file. As you follow the lessons, you'll:
+        1. Move this script into modules (Lesson 9): app.js, tasks.js, ui.js, storage.js
+        2. Update the <script> tag below to type="module"
+    -->
+    <script src="script.js"></script>
+</body>
+</html>
